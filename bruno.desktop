@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Name=Bruno
+Comment=Bruno API Client
+Exec=/opt/bruno/bruno_3.1.0_x86_64_linux.AppImage
+Icon=/opt/bruno/bruno.webp
+Terminal=false
+Categories=Development;Utility;
+MimeType=x-scheme-handler/bruno;
